@@ -1,0 +1,5 @@
+//untuk exclude file yang akan diupload
+
+.env
+/node_modules
+package-lock.json
